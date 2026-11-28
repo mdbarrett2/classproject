@@ -1,0 +1,129 @@
+
+/* Global Styles */
+
+body {
+    background-color: #F7F0E6;
+    font-family: Georgia, serif;
+    color: #5C493D;
+    margin: 0;
+}
+
+#container {
+    background-color: #F7F0E6;
+    width: 85%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+/* Header */
+
+header {
+    background-color: #9B7865;
+    color: #F7F0E6;
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 18px;
+}
+
+/* Headings */
+
+h2, h3 {
+    color: #5C493D;
+    text-align: center;
+}
+
+/* Main Content */
+
+main {
+    padding: 20px;
+}
+
+.story {
+    background-color: #E8D9C8;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.story p {
+    font-size: 17px;
+}
+
+/* Page Links */
+
+.page-links {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #D8A6A1;
+    color: #5C493D;
+    text-decoration: none;
+    padding: 13px 25px;
+    border: 2px solid #9B7865;
+    border-radius: 8px;
+    font-weight: bold;
+    min-width: 110px;
+}
+
+.button:hover {
+    background-color: #9B7865;
+    color: #F7F0E6;
+}
+
+/* Footer */
+
+footer {
+    background-color: #9B7865;
+    color: #F7F0E6;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+/* Tablet Styles */
+
+@media (min-width: 768px) {
+    #container {
+        width: 85%;
+    }
+
+    .story {
+        padding: 35px;
+    }
+}
+
+/* Desktop Styles */
+
+@media (min-width: 1024px) {
+    #container {
+        width: 80%;
+    }
+
+    .story {
+        padding: 40px 60px;
+    }
+}
