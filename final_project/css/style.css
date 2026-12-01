@@ -20,13 +20,8 @@ body {
 
 
 .page-header {
-    background-image:
-        linear-gradient(
-            rgba(65, 48, 43, 0.20),
-            rgba(65, 48, 43, 0.20)
-        ),
-        url('../images/header-background.jpg');
-
+    background-image: url('../images/crochet.png');
+    
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
