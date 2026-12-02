@@ -159,5 +159,5 @@ footer {
 img {
     width: 250px;
     height: auto;
-    position: center;
+    margin: 0 auto;
 }
