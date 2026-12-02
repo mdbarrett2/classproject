@@ -225,22 +225,3 @@ footer {
 
 
 
-.content-container {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-/* Tablets */
-@media (max-width: 900px) {
-    .content-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Phones */
-@media (max-width: 600px) {
-    .content-container {
-        grid-template-columns: 1fr;
-    }
-}
