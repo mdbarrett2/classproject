@@ -200,5 +200,26 @@ footer {
 
 
 
+/* Mobile Styles */
+@media (max-width: 767px) {
+    #lower {
+        flex-direction: column;
+    }
+
+    #container {
+        width: 90%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    main {
+        padding: 10px;
+    }
+}
+
 
 
