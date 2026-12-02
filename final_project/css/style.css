@@ -1,12 +1,6 @@
 
 /* Global Styles */
 
-img {
-    width: 250px;
-    height: auto;
-    margin: 0 auto;
-    display: block;
-}
 
 
 body {
@@ -22,7 +16,14 @@ body {
     max-width: 1200px;
     margin: 20px auto;
     padding: 15px;
-    display: flex; 
+    
+}
+
+#container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
 }
 
 /* Header */
