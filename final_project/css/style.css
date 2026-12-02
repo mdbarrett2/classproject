@@ -19,6 +19,17 @@ body {
     
 }
 
+
+
+
+#container img {
+    display: block;
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
 /* Header */
 
 
