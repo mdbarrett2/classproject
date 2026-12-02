@@ -150,14 +150,16 @@ footer {
     }
 }
 
-.fontdiner-swanky-regular {
-  font-family: "Fontdiner Swanky", serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
 img {
     width: 250px;
     height: auto;
     margin: 0 auto;
+}
+
+
+.roboto-mono {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+    font-weight: 400;
+  font-style: normal;
 }
